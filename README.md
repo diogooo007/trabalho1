@@ -1,66 +1,81 @@
-🧩 Modos do Copiloto (Ask, Edit, Plan, Agent e Study)
-dio/eu IA Incitar
+# 🧩 Modos do Copiloto (Ask, Edit, Plan, Agent e Study)
 
-O Copiloto oferece diferentes modos de interação para você escolher como quer trabalhar: desde tirar dúvidas sem mexer no código , até editar trechos específicos , planejar mudanças maiores ou delegar tarefas mais complexas com um modo mais exclusivo. A ideia é simples: você seleciona o modo que melhor combina com seu objetivo no momento e ganha velocidade com mais controle.
+![dio/me](https://img.shields.io/badge/dio-me-ff2d55)
+![IA](https://img.shields.io/badge/IA-Assistente%20Inteligente-blue)
+![Prompt](https://img.shields.io/badge/Prompt-engineering-yellow)
 
-❓ Pergunte
-O modo Ask é para fazer perguntas e entender coisas, sem alterar seu código . Você pode perguntar sobre um arquivo específico, um erro, uma função, um stack trace ou até conceitos gerais.
+O Copiloto oferece diferentes **modos de interação** para você escolher como quer trabalhar: desde **tirar dúvidas sem mexer no código**, até **editar trechos específicos**, **planejar mudanças maiores** ou **delegar tarefas mais complexas** com um modo mais autônomo. A ideia é simples: você seleciona o modo que melhor combina com seu objetivo no momento e ganha velocidade com mais controle.
 
-O Copiloto lê o contexto do projeto (arquivos abertos, seleção, etc.) e responde como um “mentor técnico” , explicando o que está acontecendo e por quê. Ele não modifica nada — só analisa e explica.
+---
 
-📄 Sugestão: prompts/prompt-ask.md
+# ❓ Ask
+O modo **Ask** é para fazer perguntas e entender coisas, **sem alterar seu código**. Você pode perguntar sobre um arquivo específico, um erro, uma função, uma stack trace ou até conceitos gerais.
 
-✏️ Editar
-O modo Edit serve para alterar o código existente . Você seleciona um trecho (ou um arquivo inteiro), descrevendo o que deseja mudar, e o Copiloto aplica o modificado diretamente.
+O Copiloto lê o contexto do projeto (arquivos abertos, seleção, etc.) e responde como um **“mentor técnico”**, explicando o que está acontecendo e por quê. **Ele não modifica nada** — só analisa e explica.
+
+📄 **Prompt:** [prompts/prompt-ask.md](prompts/prompt-ask.md)
+
+---
+
+# ✏️ Edit
+O modo **Edit** serve para **alterar código existente**. Você seleciona um trecho (ou um arquivo inteiro), descreve o que quer mudar, e o Copiloto aplica a modificação diretamente.
 
 Ideal para:
+- refactors
+- ajustes de lógica
+- melhoria de performance
+- mudança de estilo
+- conversão de linguagem
+- adicionar logs
+- tratar erros
 
-refatorações
-Grupo de lógica
-melhoria de desempenho
-mudança de estilo
-conversão de
-adicionar registros
-tratar erros
-Aqui o foco é: “pegue isso que já existe e transforme” .
+Aqui o foco é: **“pegue isso que já existe e transforme”**.
 
-📄 Prompt: prompts/prompt-edit.md
+📄 **Prompt:** [prompts/prompt-edit.md](prompts/prompt-edit.md)
 
-🧭 Plano
-Quando você pede algo mais complexo, o Copiloto pode entrar em um modo de planejamento , onde ele pensa e descreve os passos antes de sair da codificação .
+---
+
+# 🧭 Plan
+Quando você pede algo mais complexo, o Copiloto pode entrar em um modo de **planejamento**, onde ele **pensa e descreve os passos antes de sair codando**.
 
 Ele:
+- divide o problema em etapas
+- explica o que vai fazer
+- só depois executa
 
-divida o problema em etapas
-explica o que vai fazer
-só depois executa
-Isso é muito útil para grandes mudanças , novos recursos ou quando você quer validar a abordagem antes de mexer no código.
+Isso é muito útil para **mudanças grandes**, **novas features** ou quando você quer **validar a abordagem** antes de mexer no código.
 
-📄 Sugestão: prompts/prompt-plan.md
+📄 **Prompt:** [prompts/prompt-plan.md](prompts/prompt-plan.md)
 
-🤖 Agente
-O Agente é o modo mais “autônomo”. Ele pode navegar pelo projeto , criar arquivos , modificar múltiplos pontos e manter o contexto entre passos , como se fosse um dev júnior trabalhando com você.
+---
 
-Você dá um objetivo (ex.: “implementar login com JWT”) e ele decide o que precisa ser feito em vários arquivos para chegar lá.
+# 🤖 Agent
+O **Agent** é o modo mais “autônomo”. Ele pode **navegar pelo projeto**, **criar arquivos**, **modificar múltiplos pontos** e **manter contexto entre passos**, como se fosse um dev júnior trabalhando com você.
 
-📄 Prompt: prompts/prompt-agent.md
+Você dá um objetivo (ex.: “implemente login com JWT”) e ele decide o que precisa ser feito em vários arquivos para chegar lá.
 
-📚 Estudar
-O modo Study é focado em aprendizagem ativa , não só em chegar à resposta ou ao código final.
+📄 **Prompt:** [prompts/prompt-agent.md](prompts/prompt-agent.md)
+
+---
+
+# 📚 Study
+O modo **Study** é focado em **aprendizado ativo**, não só em chegar à resposta ou ao código final.
 
 Em vez de simplesmente explicar ou executar, ele:
+- ensina e guia o raciocínio
+- destaca conceitos e trade-offs
+- faz perguntas reflexivas
+- avança em progressão gradual de dificuldade
 
-ensina e guia o
-Destaca conceitos e trade-offs
-faz perguntas reflexivas
-Avançar em progressão gradual de dificuldade
-Funciona quase como um tutor particular .
+Funciona quase como um **tutor particular**.
 
-📄 Sugestão: prompts/prompt-study.md
+📄 **Prompt:** [prompts/prompt-study.md](prompts/prompt-study.md)
 
-🧠 Resumo mental rápido
-Pergunte → entender
-Planejar → planejar antes de agir
-Editar → mudar código
-Agente → executar grandes tarefas sozinho
-Estudo → compreensão ativa
+---
+
+# 🧠 Resumo mental rápido
+- **Ask** → entender  
+- **Plan** → planejar antes de agir  
+- **Edit** → mudar código  
+- **Agent** → executar tarefas grandes sozinho  
+- **Study** → entendimento ativo  
